@@ -102,6 +102,8 @@ export const metadata = {
   alternates: {
     canonical: "https://www.michaelhuang.ca",
   },
+  // Google Search Console ownership proof (URL-prefix property https://www.michaelhuang.ca/). Public by design.
+  verification: { google: "vK4P7f_BDID-pzOmL0aBm_xLbaENH5Y4s-_vePtP0vs" },
   openGraph: {
     type: "website",
     locale: "en_CA",
